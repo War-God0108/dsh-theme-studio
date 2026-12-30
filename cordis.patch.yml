@@ -1,0 +1,5 @@
+# dsh-theme-studio bundle 补丁：安装本包后自动挂载到 profile。
+# 插件配置与上传的本地壁纸独立保存在 $DSH_HOME/theme-studio/ 下，不污染 cordis.patch.yml。
+- insert:
+    - id: theme-studio
+      name: dsh-theme-studio
